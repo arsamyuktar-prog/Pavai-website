@@ -1,0 +1,6 @@
+{
+  "name": "PAVAI MAHALIR SHG",
+  "description": "Single Women Federation and rural women-led social enterprise under SELVA Trust in Pudukkottai District, Tamil Nadu. Handmade products crafted by single women with bilingual English/Tamil support, Google Sheets inquiry integration, and an AI assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
